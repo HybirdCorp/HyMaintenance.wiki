@@ -30,9 +30,11 @@ Autant que possible la mise en place de déclaration de type est encouragée.
 Bien que l'héritage soit un concept puissant, avoir une trop grosse lignée d'héritage est un anti-pattern bien connu (le [YoYo Problem](https://en.wikipedia.org/wiki/Yo-yo_problem) ). On se limitera donc sur le nombre de classe parente. 
 
 Dans l'idéal, on se fixe comme limite 3 hors de la lignée Django. Un exemple de ce que l'on s'autorise sans problème : 
-*`A(Classe Django) -- B -- C(Classe finale)` 
+
+* `A(Classe Django) -- B -- C(Classe finale)` 
+
 et voila ce que l'on s'autorise 'au maximum' :  
-`A(Classe Django) -- B -- C -- D(Classe finale)`
+* `A(Classe Django) -- B -- C -- D(Classe finale)`
 
 Les Mixins sont également un façon intéressante de partager du code entre Classe. Django les utilise à foison. Une régle simple qui devra être respecter le plus possible est de n'utiliser les mixins que dans les classes finales et jamais dans des classes intermédiaires. 
 Pour reprendre un exemple avec M1 et M2 comme mixins, voici ce qu'il ne faut pas faire : 
