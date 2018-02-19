@@ -46,11 +46,11 @@ cd hymaintenance
 ```
 Lancez la commande :
 ```
-python manage.py runerver
+python manage.py runserver
 ```
 Si vous n'avez pas PostgreSQL d'installer, lancez le serveur à l'aide cette commande :
 ```
-python manage.py runerver --settings=hymaintenance.sqlite_tests_settings
+python manage.py runserver --settings=hymaintenance.sqlite_tests_settings
 ```
 
 # Développement avec PyCharm
