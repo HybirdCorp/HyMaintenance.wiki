@@ -34,24 +34,9 @@ Activer votre environnement virtuel :
 ```
 workon <nom_venv>
 ```
-Installez toutes les librairies pythons nécessaires (cf requierements.txt) :
+Installez toutes les librairies pythons nécessaires (cf requirements.txt) :
 ```
-pip install coverage==4.0.3
-pip install django-debug-toolbar==1.4
-pip install django-extensions==1.6.7
-pip install django-grappelli==2.10.1
-pip install django-ordered-model==1.2.1
-pip install django>=1.11.0
-pip install factory_boy==2.8.1
-pip install flake8==3.2.1
-pip install ipython==5.1.0
-pip install isort==4.2.5
-pip install psycopg2==2.6.2
-pip install python-crontab==2.1.1
-pip install python-dateutil==2.6.0
-pip install pytz==2016.4
-pip install raven==5.32.0
-pip install tox==2.3.1
+pip install -r requirements.txt
 ```
 
 # Utilisation
