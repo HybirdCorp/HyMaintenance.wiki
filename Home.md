@@ -5,3 +5,4 @@ Table des matières du wiki :
 * [Comment on développe sur HyMaintenance?](to_code_or_not_to_code)
 * [Review de code, petite explication](about_reviewing_code)
 * [Standards de code](code_standard)
+* [Problèmes Résolus](installation)
