@@ -73,7 +73,13 @@ sudo apt-get update; sudo apt-get install pycharm
 ```
 Ouvrir un projet existant en cliquand sur le dossier HyMaintenance
 
-Configurez PyCharm pour qu'il utilise votre environnement virtuel dans *file/Settings .../Project: hymaintenance/Project Interpreter* et mettez le chemin de votre environnement virtuel.
+Configurez PyCharm pour qu'il utilise votre environnement virtuel : 
+* allez dans *file/Settings .../Project: hymaintenance/Project Interpreter* 
+* cliquez sur l'engrenage puis *add local*
+* cochez *existing environnement* 
+* entrez l'url vers votre *bin/python*, `/home/<username>/.virtualenvs/<envname>/bin/python3`
+* cliquez sur *ok* puis *apply*
+
 Vérifiez qu'il y a bien écrit dans *Project Interpreter* 
 `Python 3.6 (<nom_venv>) ~/.virtualenvs/venv/bin/python`
 
