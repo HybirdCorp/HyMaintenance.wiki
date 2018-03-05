@@ -38,7 +38,18 @@ Installez toutes les librairies pythons nécessaires (cf requirements.txt) :
 ```
 pip install -r requirements.txt
 ```
-
+Créez un superutilisateur sur votre projet django. Mettez-vous dans le dossier hymaintenance :
+```
+cd hymaintenance
+```
+Lancez la commande :
+```
+python manage.py createsuperuser
+```
+Si vous n'avez pas PostgreSQL d'installer, lancez le serveur à l'aide cette commande :
+```
+python manage.py createsuperuser --settings=hymaintenance.sqlite_tests_settings
+```
 # Utilisation
 Pour lancer HyMaintenance, mettez-vous dans le dossier hymaintenance :
 ```
