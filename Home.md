@@ -7,3 +7,5 @@ Table des matières du wiki :
 * [Review de code, petite explication](about_reviewing_code)
 * [Standards de code](code_standard)
 * [Problèmes Résolus](solved_problems)
+* [Cas d'utilisations de HyMaintenance](use_cases)
+* [Liste des cas d'utilisations de HyMaintenance à expliciter](undefined_use_cases)
