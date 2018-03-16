@@ -20,6 +20,14 @@ L'*intervenant* souhaite ajouter un nouveau projet dans *HyMaintenance*. Dans un
 
 4. Retourne étape 2. pour n+1 tant que n <= 3
 
+5. L'*intervenant* valide sa requête
+
+6. Le *système* enregistre la nouvelle société
+
+7. Le *système* enregistre les n nouveaux contracts
+
+7. Le *système* redirige l'*intervenant* sur la page d'accueil
+
 ## Extension
 2.a L'*intervenant* choisi que le compteur sera inactif, retourne à l'étape 2. pour n+1 tant que n <= 3
 
@@ -34,6 +42,9 @@ L'*intervenant* souhaite ajouter un nouveau projet dans *HyMaintenance*. Dans un
 1. L'*intervenant* renseigne une société déjà existante : L'interface répond que la société existe déjà
 
 3.a.1 L'*intervenant* entre un nombre négatif : L'interface répond qu'il faut un nombre positif
+
+## UI
+Pour acces au formulaire de création de projet, l'*intervenant* clique sur le bouton `ajouter un projet` sur le header de la page d'accueil.
 
 ## Informations par rapport au projet
 * priority : must
