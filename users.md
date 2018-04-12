@@ -6,9 +6,12 @@ Voici la liste des différents personnes qui peuvent être amené à utiliser *H
     * créer des issues
     * ajouter des crédits
     * etc ...
-* Manager *customer_user*: peut consulter la page récapitulative de la société.
+* Manager *manager*: peut consulter la page récapitulative de la société.
+* Auteur *Issuer* : c'est l'auteur d'une issue, actuellement c'est uniquement un Salarié (TODO: peut être aussi un Intervenant ou un Manager).
 
 Ne sont pas des utilisateurs mais existe dans l'application :
-* Salariés *customer* : ne peut pas se logger
+* Salariés *employee* : ne peut pas se logger
 
-TODO admin : prendre des droits de l'*operator* tels que *créer les sociétés*.
+* TODO admin : prendre des droits de l'*operator* tels que *créer les sociétés*.
+
+*Note : dans le model : MaintenanceConsumer(salarié), MaintenanceUser(intervenant/manager)*
