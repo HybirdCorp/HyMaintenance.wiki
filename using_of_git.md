@@ -14,7 +14,7 @@ Dans le cas d'une branche de feature où plusieurs personnes travailleront ensem
 
 L'objectif est d'avoir des branches qui ont une courte durée de vie. 
 
-Une fois la PR faite, une review peut-être demandé (elle doit obligatoirement être demandé lorsque la personne qui code est nouvelle sur le projet).
+Une fois la PR faite, une review doit être demandé.
 
 ## Commande git 
 
