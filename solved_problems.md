@@ -13,3 +13,24 @@ Sources :
 * [doc django formatage date](https://docs.djangoproject.com/en/2.0/ref/templates/builtins/#date)
 * [commit de référence](https://github.com/HybirdCorp/HyMaintenance/pull/27/commits/6066732f6d98dc49a9c5109b0e599d4952dd5b22)
 
+# Comment faire un test sur ure methode de vue 
+
+```
+    def test_previous_page(self):
+        factory = RequestFactory()
+        request = factory.get(self.form_url)
+        request.user = self.admin
+        - view = ConsumerCreateView()
+        - view.request = request
+        - view.user = self.admin
+        - view.object = MaintenanceUser
+        - view.company = self.company
+        + view = ConsumerCreateView(request=request, user=self.admin, object=MaintenanceUser)
+
+        - context = view.get_context_data()
+        - self.assertEqual(reverse("high_ui:dashboard"), context["previous_page"])
+        + previous_page = view.previous_page()
+        + self.assertEqual(reverse("high_ui:dashboard"), previous_page)
+```
+
+https://github.com/HybirdCorp/HyMaintenance/pull/400/files
