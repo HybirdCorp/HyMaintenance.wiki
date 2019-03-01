@@ -15,22 +15,32 @@ Sources :
 
 # Comment faire un test sur ure methode de vue 
 
+NON
 ```
     def test_previous_page(self):
         factory = RequestFactory()
         request = factory.get(self.form_url)
         request.user = self.admin
-        - view = ConsumerCreateView()
-        - view.request = request
-        - view.user = self.admin
-        - view.object = MaintenanceUser
-        - view.company = self.company
-        + view = ConsumerCreateView(request=request, user=self.admin, object=MaintenanceUser)
+        view = ConsumerCreateView()
+        view.request = request
+        view.user = self.admin
+        view.object = MaintenanceUser
+        view.company = self.company
 
-        - context = view.get_context_data()
-        - self.assertEqual(reverse("high_ui:dashboard"), context["previous_page"])
-        + previous_page = view.previous_page()
-        + self.assertEqual(reverse("high_ui:dashboard"), previous_page)
+        context = view.get_context_data()
+        self.assertEqual(reverse("high_ui:dashboard"), context["previous_page"])
+```
+
+OUI
+```
+    def test_previous_page(self):
+        factory = RequestFactory()
+        request = factory.get(self.form_url)
+        request.user = self.admin
+        view = ConsumerCreateView(request=request, user=self.admin, object=MaintenanceUser)
+
+        previous_page = view.previous_page()
+        self.assertEqual(reverse("high_ui:dashboard"), previous_page)
 ```
 
 https://github.com/HybirdCorp/HyMaintenance/pull/400/files
